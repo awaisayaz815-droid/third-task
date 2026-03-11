@@ -1,0 +1,137 @@
+ body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* Top Logo Section */
+        .header {
+            padding: 20px 50px;
+            margin-left: -25px;
+        }
+        .logo {
+            width: 80px;
+            height: 80px;
+            background-color: #8B2323; /* Maroon color */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 10px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Main Container */
+        .container {
+            background-color: #8B2323; /* Dark Red/Maroon */
+            color: white;
+            display: flex;
+            min-height: 100vh;
+            padding: 80px 50px;
+            position: relative;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 85% 100%, 0 100%); /* Bottom-right cut effect */
+            border-left: white 15px solid;
+
+        }
+
+        /* Left Side Content */
+        .left-side {
+            flex: 1;
+            padding-right: 50px;
+        }
+        .left-side h1 {
+            font-size: 80px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .left-side p {
+            font-size: 18px;
+            line-height: 1.5;
+            max-width: 450px;
+        }
+        .left-side .date {
+            font-weight: bold;
+            margin-top: 30px;
+            font-size: 22px;
+        }
+
+        /* Right Side Form */
+        .right-side {
+            flex: 1;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            background: transparent;
+            border: 1.5px solid white;
+            padding: 12px;
+            color: white;
+            box-sizing: border-box;
+            outline: none;
+        }
+        ::placeholder {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* Award Section */
+        .award-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 30px 0 5px 0;
+        }
+        .award-subtitle {
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        .checkbox-group input {
+            margin-right: 10px;
+        }
+        textarea {
+            height: 100px;
+            margin-bottom: 25px;
+            resize: none;
+        }
+
+        /* Success Button */
+        .success-btn {
+            background-color: white;
+            color: #333;
+            padding: 15px 30px;
+            border: none;
+            font-size: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            width: 100%;
+            justify-content: center;
+            font-weight: 500;
+        }
+        .success-btn span {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Responsive for Mobile */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                clip-path: none;
+            }
+            .left-side h1 {
+                font-size: 50px;
+            }
+           
+            }
+        
